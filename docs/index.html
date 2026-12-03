@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banking Exam Monitor</title><style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--card:#f5f6f8;--bd:#d9dce1;--ok:#1a7f37;--bad:#c62828;--ac:#1d4ed8}
+@media(prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e8e8;--mut:#9aa0a6;--card:#1e2128;--bd:#333842;--ok:#4ade80;--bad:#f87171;--ac:#7aa2ff}}
+body{font:15px system-ui,sans-serif;background:var(--bg);color:var(--fg);padding:16px;max-width:1100px;margin:auto}
+h1{font-size:20px}h2{font-size:16px;margin:22px 0 8px}.row{display:flex;gap:8px;flex-wrap:wrap}
+input,select{padding:8px;background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin:6px 0}
+.tag{font-size:12px;padding:1px 7px;border-radius:10px;border:1px solid var(--bd);color:var(--mut)}a{color:var(--ac)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}.m{color:var(--mut);font-size:13px}.scroll{overflow-x:auto}
+</style></head><body><h1>Banking &amp; Regulatory Exam Monitor</h1><div id="gen" class="m">Loading…</div>
+<h2>Source health</h2><div id="health" class="row"></div>
+<div class="row" style="margin-top:16px"><select id="org"><option value="">All organizations</option></select>
+<select id="type"><option value="">All types</option></select><input id="q" placeholder="Search exam / post name"></div>
+<h2>Upcoming exams</h2><div id="exams"></div><h2>Open application deadlines</h2><div id="dl"></div>
+<h2>New in last 7 days</h2><div id="new"></div><h2>All history</h2><div id="all"></div>
+<h2>Run log</h2><div id="logs" class="m scroll"></div>
+<script>
+const $=id=>document.getElementById(id),E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D;const today=new Date().toISOString().slice(0,10);
+const card=n=>`<div class="card"><span class="tag">${E(n.org)}</span> <span class="tag">${E(n.ntype)}</span>${n.updated?' <span class="tag">updated</span>':''}${n.seeded?' <span class="tag">baseline</span>':''}
+<div><a href="${E(n.url)}" target="_blank" rel="noopener">${E(n.title)}</a></div>
+<div class="m">First seen ${E(n.first_seen.slice(0,10))} · Notice: ${E(n.notice_date||"not stated")} · Deadline: ${E(n.deadline||"not stated")} · Exam: ${E(n.exam_date||"not stated")} · ${n.alerted?"email sent/baselined":"pending alert"}</div></div>`;
+function render(){const o=$("org").value,t=$("type").value,q=$("q").value.toLowerCase();
+ const f=D.notifications.filter(n=>(!o||n.org==o)&&(!t||n.ntype==t)&&(!q||n.title.toLowerCase().includes(q)));
+ const put=(id,a)=>$(id).innerHTML=a.map(card).join("")||'<div class="m">Nothing to show.</div>';
+ put("exams",f.filter(n=>n.exam_date>=today).sort((a,b)=>a.exam_date.localeCompare(b.exam_date)));
+ put("dl",f.filter(n=>n.deadline>=today).sort((a,b)=>a.deadline.localeCompare(b.deadline)));
+ put("new",f.filter(n=>Date.now()-new Date(n.first_seen)<7*864e5&&!n.seeded));put("all",f);}
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;
+ const age=(Date.now()-new Date(d.generated))/6e4;
+ $("gen").innerHTML=`Last run: ${E(d.generated)} — <span class="${age<90?'ok':'bad'}">${age<90?'monitor healthy':'monitor looks STALE ('+Math.round(age)+' min ago)'}</span>`;
+ $("health").innerHTML=d.health.map(h=>`<div class="card"><b>${E(h.org)}</b> <span class="${h.fails?'bad':'ok'}">${h.fails?'failing ×'+h.fails:'OK'}</span><div class="m">last ok ${E(h.last_ok||"never")}<br>${h.last_count} relevant links</div></div>`).join("");
+ [...new Set(d.notifications.map(n=>n.org))].forEach(v=>$("org").add(new Option(v,v)));
+ [...new Set(d.notifications.map(n=>n.ntype))].forEach(v=>$("type").add(new Option(v,v)));
+ $("logs").innerHTML=d.logs.map(l=>`<div class="${l.level=='ERROR'?'bad':''}">${E(l.ts)} ${E(l.level)} ${E(l.msg)}</div>`).join("");
+ ["org","type","q"].forEach(i=>$(i).oninput=render);render();}).catch(e=>$("gen").textContent="No data yet — run the workflow once.");
+</script></body></html>
