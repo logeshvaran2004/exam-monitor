@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:21:42+00:00",
+ "generated": "2026-12-17T15:10:46+00:00",
  "notifications": [
   {
    "id": "e4d34ce295ef6bd9880dcd447d7824f227b005f1",
@@ -4389,46 +4389,81 @@
  "health": [
   {
    "org": "RBI",
-   "last_ok": "2026-12-17T14:09:21+00:00",
+   "last_ok": "2026-12-17T14:58:24+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-17T14:09:21+00:00",
+   "last_run": "2026-12-17T14:58:24+00:00",
    "last_count": 1
   },
   {
    "org": "SEBI",
-   "last_ok": "2026-12-17T14:09:27+00:00",
+   "last_ok": "2026-12-17T14:58:32+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-17T14:09:27+00:00",
+   "last_run": "2026-12-17T14:58:32+00:00",
    "last_count": 255
   },
   {
    "org": "NABARD",
    "last_ok": null,
-   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7a88bead65a0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
-   "fails": 268,
-   "last_run": "2026-12-17T14:21:12+00:00",
+   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7d65e6bd2930>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
+   "fails": 269,
+   "last_run": "2026-12-17T15:10:15+00:00",
    "last_count": 0
   },
   {
    "org": "IFSCA",
-   "last_ok": "2026-12-17T14:21:40+00:00",
+   "last_ok": "2026-12-17T15:10:44+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-17T14:21:40+00:00",
+   "last_run": "2026-12-17T15:10:44+00:00",
    "last_count": 10
   },
   {
    "org": "PFRDA",
-   "last_ok": "2026-12-17T14:21:42+00:00",
+   "last_ok": "2026-12-17T15:10:46+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-17T14:21:42+00:00",
+   "last_run": "2026-12-17T15:10:46+00:00",
    "last_count": 5
   }
  ],
  "logs": [
+  {
+   "ts": "2026-12-17T15:10:46+00:00",
+   "level": "INFO",
+   "msg": "PFRDA: 5 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-17T15:10:44+00:00",
+   "level": "INFO",
+   "msg": "IFSCA: 10 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-17T15:10:15+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7d65e6c201d0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-17T15:06:20+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7d65e6c20ec0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-17T15:02:27+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7d65e6bd2930>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-17T14:58:32+00:00",
+   "level": "INFO",
+   "msg": "SEBI: 255 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-17T14:58:24+00:00",
+   "level": "INFO",
+   "msg": "RBI: 1 relevant links, 0 new/updated"
+  },
   {
    "ts": "2026-12-17T14:21:42+00:00",
    "level": "INFO",
@@ -5141,41 +5176,6 @@
   },
   {
    "ts": "2026-12-16T23:00:27+00:00",
-   "level": "INFO",
-   "msg": "PFRDA: 3 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-16T23:00:25+00:00",
-   "level": "INFO",
-   "msg": "IFSCA: 10 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-16T22:59:38+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7b9719a0a870>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-16T22:55:44+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7b9719a36cc0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-16T22:51:49+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7b9719ada630>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-16T22:47:54+00:00",
-   "level": "INFO",
-   "msg": "SEBI: 255 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-16T22:47:47+00:00",
-   "level": "INFO",
-   "msg": "RBI: 1 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-16T22:27:17+00:00",
    "level": "INFO",
    "msg": "PFRDA: 3 relevant links, 0 new/updated"
   }
