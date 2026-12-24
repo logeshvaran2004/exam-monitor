@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:40:25+00:00",
+ "generated": "2026-12-24T04:41:02+00:00",
  "notifications": [
   {
    "id": "3d876322cc35f0c98528dfaee9a9f0d859356392",
@@ -4565,46 +4565,81 @@
  "health": [
   {
    "org": "RBI",
-   "last_ok": "2026-12-24T03:28:12+00:00",
-   "last_error": "https://www.rbi.org.in/: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/",
+   "last_ok": "2026-12-24T04:28:50+00:00",
+   "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-24T03:28:12+00:00",
-   "last_count": 0
+   "last_run": "2026-12-24T04:28:50+00:00",
+   "last_count": 1
   },
   {
    "org": "SEBI",
-   "last_ok": "2026-12-24T03:28:16+00:00",
+   "last_ok": "2026-12-24T04:28:55+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-24T03:28:16+00:00",
+   "last_run": "2026-12-24T04:28:55+00:00",
    "last_count": 256
   },
   {
    "org": "NABARD",
    "last_ok": null,
-   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f7a58c19a00>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
-   "fails": 469,
-   "last_run": "2026-12-24T03:39:50+00:00",
+   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7fce41277bc0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
+   "fails": 470,
+   "last_run": "2026-12-24T04:40:28+00:00",
    "last_count": 0
   },
   {
    "org": "IFSCA",
-   "last_ok": "2026-12-24T03:40:24+00:00",
+   "last_ok": "2026-12-24T04:41:01+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-24T03:40:24+00:00",
+   "last_run": "2026-12-24T04:41:01+00:00",
    "last_count": 13
   },
   {
    "org": "PFRDA",
-   "last_ok": "2026-12-24T03:40:25+00:00",
+   "last_ok": "2026-12-24T04:41:02+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-24T03:40:25+00:00",
+   "last_run": "2026-12-24T04:41:02+00:00",
    "last_count": 7
   }
  ],
  "logs": [
+  {
+   "ts": "2026-12-24T04:41:02+00:00",
+   "level": "INFO",
+   "msg": "PFRDA: 7 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-24T04:41:01+00:00",
+   "level": "INFO",
+   "msg": "IFSCA: 13 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-24T04:40:28+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7fce41d87b00>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-24T04:36:37+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7fce412588f0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-24T04:32:46+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7fce41277bc0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-24T04:28:55+00:00",
+   "level": "INFO",
+   "msg": "SEBI: 256 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-24T04:28:50+00:00",
+   "level": "INFO",
+   "msg": "RBI: 1 relevant links, 0 new/updated"
+  },
   {
    "ts": "2026-12-24T03:40:25+00:00",
    "level": "INFO",
@@ -5319,41 +5354,6 @@
    "ts": "2026-12-23T12:00:32+00:00",
    "level": "WARNING",
    "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f587368ba70>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-23T11:56:39+00:00",
-   "level": "INFO",
-   "msg": "SEBI: 256 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-23T11:56:30+00:00",
-   "level": "INFO",
-   "msg": "RBI: 1 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-23T11:30:36+00:00",
-   "level": "INFO",
-   "msg": "Alert sent: SEBI - Advance Intimation for Recruitment of Officer Grade A (Assistant Manager) 2026 -"
-  },
-  {
-   "ts": "2026-12-23T11:30:15+00:00",
-   "level": "INFO",
-   "msg": "PFRDA: 7 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-23T11:30:13+00:00",
-   "level": "INFO",
-   "msg": "IFSCA: 11 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-23T11:29:41+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7feec8d886e0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-23T11:25:50+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7feec82548f0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
   }
  ]
 }
