@@ -1,10 +1,42 @@
 {
- "generated": "2026-12-28T12:36:24+00:00",
+ "generated": "2026-12-28T13:56:29+00:00",
  "notifications": [
+  {
+   "id": "66c5093ff259601bd44c2712dc9ac0801800b3be",
+   "org": "IFSCA",
+   "title": "1 28/12/2026 Advertisement for Internship at IFSCA",
+   "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=96e7bcfa2a4692dcc04060412e2436b2&fileName=Internship_Notification_2027_20261228_0652.pdf&TitleName=Career",
+   "ntype": "Application",
+   "first_seen": "2026-12-28T13:55:26+00:00",
+   "notice_date": "2026-12-28",
+   "deadline": null,
+   "exam_date": null,
+   "enriched": 1,
+   "attempts": 0,
+   "alerted": 1,
+   "seeded": 0,
+   "updated": 0
+  },
+  {
+   "id": "146b0325fbc58c6b715d4e9124a625c114cb3c26",
+   "org": "IFSCA",
+   "title": "Advertisement for Internship at IFSCA",
+   "url": "https://ifsca.gov.in/Career/Index?MId=uLkruHtX7Iw=",
+   "ntype": "Application",
+   "first_seen": "2026-12-28T13:55:26+00:00",
+   "notice_date": null,
+   "deadline": null,
+   "exam_date": null,
+   "enriched": 1,
+   "attempts": 0,
+   "alerted": 1,
+   "seeded": 0,
+   "updated": 0
+  },
   {
    "id": "3d876322cc35f0c98528dfaee9a9f0d859356392",
    "org": "IFSCA",
-   "title": "1 23/12/2026 Advertisement for the position of Senior Consultant, Consultant Grade-I, and Young professional in IFSCA",
+   "title": "2 23/12/2026 Advertisement for the position of Senior Consultant, Consultant Grade-I, and Young professional in IFSCA",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=96e7bcfa2a4692dcc04060412e032f1a&fileName=Advetisement_for_the_position_of_Senior_Consultant_Consultant_Grade_I_and_Young_professional_in_IFSCA_20261223_0522.pdf&TitleName=Career",
    "ntype": "Application",
    "first_seen": "2026-12-23T12:09:07+00:00",
@@ -15,12 +47,12 @@
    "attempts": 0,
    "alerted": 1,
    "seeded": 0,
-   "updated": 0
+   "updated": 1
   },
   {
    "id": "21db752ca5a63ba2bd72c8f5bf55a08fd6c41ed0",
    "org": "IFSCA",
-   "title": "2 23/12/2026 Result of Vacancy Notification dated 16.09.2026",
+   "title": "3 23/12/2026 Result of Vacancy Notification dated 16.09.2026",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=96e7bcfa2a4692dcc04060412e0365d7&fileName=Result_of_Vacancy_Notification_dated_16_09_2026_20261223_0525.pdf&TitleName=Career",
    "ntype": "Result",
    "first_seen": "2026-12-23T12:09:07+00:00",
@@ -31,7 +63,7 @@
    "attempts": 0,
    "alerted": 1,
    "seeded": 0,
-   "updated": 0
+   "updated": 1
   },
   {
    "id": "62c5d05e1d7bb71af561f5395e2ea1cb18364166",
@@ -132,7 +164,7 @@
   {
    "id": "0a9a2f31a61b4fc2b63812556070ee345d2ff8e2",
    "org": "IFSCA",
-   "title": "3 22/12/2026 Selection for the post of Technical Member in Securities Appellate Tribunal (SAT), Mumbai - Reg.",
+   "title": "4 22/12/2026 Selection for the post of Technical Member in Securities Appellate Tribunal (SAT), Mumbai - Reg.",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=fc2cfb582037f82d92801abc77b062de&fileName=Vacancy_Circular_for_the_post_of_Technical_Member_in_SAT_20261222_0257.pdf&TitleName=Career",
    "ntype": "Other",
    "first_seen": "2026-12-22T09:50:28+00:00",
@@ -292,7 +324,7 @@
   {
    "id": "fd30e3ff2560050624083349769ca0cd0edaaafc",
    "org": "IFSCA",
-   "title": "4 21/10/2026 Advertisement for the position of Young professional, Consultant Grade 1, Consultant Grade II Senior Consultant in IFSCA dated 09.10.2026 - Corrigendum",
+   "title": "5 21/10/2026 Advertisement for the position of Young professional, Consultant Grade 1, Consultant Grade II Senior Consultant in IFSCA dated 09.10.2026 - Corrigendum",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d27efe79&fileName=Advertisement_for_the_position_of_Young_professional__Consultant_Grade_1__Consultant_Grade_II__Senior_Consultant_in_IFSCA_Corrigendum_20261021_0805.pdf&TitleName=Career",
    "ntype": "Notice / Corrigendum",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -308,7 +340,7 @@
   {
    "id": "1f4f31f700928528c50cb158540e6d9b7b894221",
    "org": "IFSCA",
-   "title": "5 19/10/2026 Recruitment to the post of ED on Deputation/ contract basis in IFSCA",
+   "title": "6 19/10/2026 Recruitment to the post of ED on Deputation/ contract basis in IFSCA",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d2721a84&fileName=Recruitment_to_the_post_of_ED_on_Deputation_basis_20261019_0223.pdf&TitleName=Career",
    "ntype": "Application",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -324,7 +356,7 @@
   {
    "id": "38f1c4fd3187f1c24ac32b63ccaec53427d42419",
    "org": "IFSCA",
-   "title": "6 09/10/2026 Advertisement for the position of Young Professional, Consultant Grade I,Consultant Grade II and Senior Consultant in IFSCA",
+   "title": "7 09/10/2026 Advertisement for the position of Young Professional, Consultant Grade I,Consultant Grade II and Senior Consultant in IFSCA",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d23f86ee&fileName=Advetisement_for_the_position_of_Young_Professional__Consultant_Grade_I_Consultant_Grade_II_and_Senior_Consultant_in_IFSCA_20261009_0635.pdf&TitleName=Career",
    "ntype": "Application",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -340,7 +372,7 @@
   {
    "id": "d1efdfb9600f50b1455d29caf9ad15201b0b6288",
    "org": "IFSCA",
-   "title": "7 08/10/2026 Extension of date for receipt of applications for Young Professional and Consultant Grade I in IFSCA - Advt. dated 16.09.2026",
+   "title": "8 08/10/2026 Extension of date for receipt of applications for Young Professional and Consultant Grade I in IFSCA - Advt. dated 16.09.2026",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=850da50e42b9c192894a42a7d233eec4&fileName=Extension_of_date_for_receipt_of_applications_for_Young_Professional_and_Consultant_Grade_I_in_IFSCA___Advt__dated_16_09_2026_20261008_0631.pdf&TitleName=Career",
    "ntype": "Application",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -356,7 +388,7 @@
   {
    "id": "936cf6e236839380c54898fd2cd68827f9d8a58c",
    "org": "IFSCA",
-   "title": "8 16/09/2026 Advetisement for the position of Young Professional, Consultant Grade I in IFSCA",
+   "title": "9 16/09/2026 Advetisement for the position of Young Professional, Consultant Grade I in IFSCA",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a60cc8&fileName=Advertisement_for_the_position_of_Consultant_Grade_1_and_Young_Professionals_in_IFSCA_20260916_0233.pdf&TitleName=Career",
    "ntype": "Other",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -372,7 +404,7 @@
   {
    "id": "a3671c8133a2a73f3219781adc89701b74e8c62e",
    "org": "IFSCA",
-   "title": "9 16/09/2026 Result of Vacancy Notification dated 03.03.2026",
+   "title": "10 16/09/2026 Result of Vacancy Notification dated 03.03.2026",
    "url": "https://ifsca.gov.in/CommonDirect/GetFileView?id=b64bc220b28b988fb41d045999a782c5&fileName=Result_of_Vacancy_Notification_dated_03_03_2026_20260916_0549.pdf&TitleName=Career",
    "ntype": "Result",
    "first_seen": "2026-12-03T07:19:27+00:00",
@@ -4565,46 +4597,126 @@
  "health": [
   {
    "org": "RBI",
-   "last_ok": "2026-12-28T12:24:04+00:00",
+   "last_ok": "2026-12-28T13:43:02+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-28T12:24:04+00:00",
+   "last_run": "2026-12-28T13:43:02+00:00",
    "last_count": 2
   },
   {
    "org": "SEBI",
-   "last_ok": "2026-12-28T12:24:13+00:00",
+   "last_ok": "2026-12-28T13:43:10+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-28T12:24:13+00:00",
+   "last_run": "2026-12-28T13:43:10+00:00",
    "last_count": 256
   },
   {
    "org": "NABARD",
    "last_ok": null,
-   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f8f80977e90>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
-   "fails": 604,
-   "last_run": "2026-12-28T12:35:53+00:00",
+   "last_error": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7efda5b7fe00>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))",
+   "fails": 605,
+   "last_run": "2026-12-28T13:54:56+00:00",
    "last_count": 0
   },
   {
    "org": "IFSCA",
-   "last_ok": "2026-12-28T12:36:22+00:00",
+   "last_ok": "2026-12-28T13:55:26+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-28T12:36:22+00:00",
-   "last_count": 13
+   "last_run": "2026-12-28T13:55:26+00:00",
+   "last_count": 14
   },
   {
    "org": "PFRDA",
-   "last_ok": "2026-12-28T12:36:24+00:00",
+   "last_ok": "2026-12-28T13:55:27+00:00",
    "last_error": null,
    "fails": 0,
-   "last_run": "2026-12-28T12:36:24+00:00",
+   "last_run": "2026-12-28T13:55:27+00:00",
    "last_count": 7
   }
  ],
  "logs": [
+  {
+   "ts": "2026-12-28T13:56:29+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - Advertisement for Internship at IFSCA"
+  },
+  {
+   "ts": "2026-12-28T13:56:28+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 1 28/12/2026 Advertisement for Internship at IFSCA"
+  },
+  {
+   "ts": "2026-12-28T13:56:27+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 3 23/12/2026 Result of Vacancy Notification dated 16.09.2026"
+  },
+  {
+   "ts": "2026-12-28T13:56:26+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 2 23/12/2026 Advertisement for the position of Senior Consultant, Consultant Gra"
+  },
+  {
+   "ts": "2026-12-28T13:56:25+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 10 16/09/2026 Result of Vacancy Notification dated 03.03.2026"
+  },
+  {
+   "ts": "2026-12-28T13:56:24+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 8 08/10/2026 Extension of date for receipt of applications for Young Professiona"
+  },
+  {
+   "ts": "2026-12-28T13:56:23+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 7 09/10/2026 Advertisement for the position of Young Professional, Consultant Gr"
+  },
+  {
+   "ts": "2026-12-28T13:56:22+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 6 19/10/2026 Recruitment to the post of ED on Deputation/ contract basis in IFSC"
+  },
+  {
+   "ts": "2026-12-28T13:56:21+00:00",
+   "level": "INFO",
+   "msg": "Alert sent: IFSCA - 5 21/10/2026 Advertisement for the position of Young professional, Consultant Gr"
+  },
+  {
+   "ts": "2026-12-28T13:55:27+00:00",
+   "level": "INFO",
+   "msg": "PFRDA: 7 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-28T13:55:26+00:00",
+   "level": "INFO",
+   "msg": "IFSCA: 14 relevant links, 11 new/updated"
+  },
+  {
+   "ts": "2026-12-28T13:54:56+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7efda5c04d70>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-28T13:50:59+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7efda5b2f740>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-28T13:47:05+00:00",
+   "level": "WARNING",
+   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7efda5b7fe00>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
+  },
+  {
+   "ts": "2026-12-28T13:43:10+00:00",
+   "level": "INFO",
+   "msg": "SEBI: 256 relevant links, 0 new/updated"
+  },
+  {
+   "ts": "2026-12-28T13:43:02+00:00",
+   "level": "INFO",
+   "msg": "RBI: 2 relevant links, 0 new/updated"
+  },
   {
    "ts": "2026-12-28T12:36:24+00:00",
    "level": "INFO",
@@ -5274,86 +5386,6 @@
    "ts": "2026-12-27T20:22:53+00:00",
    "level": "WARNING",
    "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f88ed77bd40>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T20:18:56+00:00",
-   "level": "INFO",
-   "msg": "SEBI: 256 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T20:18:52+00:00",
-   "level": "INFO",
-   "msg": "RBI: 1 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T20:00:36+00:00",
-   "level": "INFO",
-   "msg": "PFRDA: 7 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T20:00:34+00:00",
-   "level": "INFO",
-   "msg": "IFSCA: 13 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T20:00:03+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f427f233680>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:56:10+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f427e751460>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:52:15+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f427e783f80>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:48:23+00:00",
-   "level": "INFO",
-   "msg": "SEBI: 256 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T19:48:16+00:00",
-   "level": "INFO",
-   "msg": "RBI: 1 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T19:28:58+00:00",
-   "level": "INFO",
-   "msg": "PFRDA: 7 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T19:28:56+00:00",
-   "level": "INFO",
-   "msg": "IFSCA: 13 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T19:28:26+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f2ec9f03080>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:24:28+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers.aspx: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers.aspx (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f2ec9e5c980>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:20:33+00:00",
-   "level": "WARNING",
-   "msg": "NABARD fetch failed: https://www.nabard.org/careers-notices1.aspx?cid=693&id=26: HTTPSConnectionPool(host='www.nabard.org', port=443): Max retries exceeded with url: /careers-notices1.aspx?cid=693&id=26 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nabard.org', port=443) at 0x7f2ec9e7bad0>, 'Connection to www.nabard.org timed out. (connect timeout=30)'))"
-  },
-  {
-   "ts": "2026-12-27T19:16:38+00:00",
-   "level": "INFO",
-   "msg": "SEBI: 256 relevant links, 0 new/updated"
-  },
-  {
-   "ts": "2026-12-27T19:16:29+00:00",
-   "level": "INFO",
-   "msg": "RBI: 1 relevant links, 0 new/updated"
   }
  ]
 }
